@@ -1,0 +1,13 @@
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 始計第一　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 作戰第二　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 謀攻第三　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 軍形第四　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 兵勢第五　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 虛實第六　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 軍爭第七　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 九變第八　　　　\hspace {1em}十一
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 行軍第九　　　　\hspace {1em}十二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 地形第十　　　　\hspace {1em}十三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 九地第十一　　　\hspace {1em}十五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 火攻第十二　　　\hspace {1em}十八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 用間第十三　　　\hspace {1em}十八
